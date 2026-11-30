@@ -8,27 +8,39 @@
   </head>
   <body>
     <div class="container">
-      <div class="app-title ">
+      <div class="app-title">
         <h1 class="title">Clock</h1>
       </div>
 
-      <div class="num-container ">
+      <!-- clock -->
+      <div class="clock num-container clock-container">
         <div class="num-wrapper"><h3 class="num"></h3></div>
       </div>
 
-      <div class="timer-tile app-title hidden">
-        <h1 class="title">Timer</h1>
-      </div>
-
-      <div class="timer-container num-container hidden">
+      <!-- timer -->
+      <div class="timer timer-container hidden num-container">
         <div class="timer-wrapper num-wrapper">
-            <h3 class="timer-num"></h3>
+          <label>
+            <input type="number" placeholder="Hour" />
+            <input type="number" placeholder="Min" />
+            <input type="number" placeholder="Sec" />
+          </label>
+          <button class="btn-save">Start</button>
         </div>
       </div>
 
-      <div class="menu-wrapper">
-
+      <!-- sekundomer -->
+      <div class="sekundomer sekund-container hidden num-container">
+        <div class="sekund-wrapper">
+            <p class="s_hour">00:</p>
+            <p class="s_min">00:</p>
+            <p class="s_secund">00</p>
+          `;
+        </div>
+        <button class="start-btn">Start</button>
       </div>
+
+      <div class="menu-wrapper"></div>
     </div>
 
     <script src="./js/app.js"></script>
